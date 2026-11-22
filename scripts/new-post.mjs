@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Thoys Inc.
+// Copyright (c) 2026 Jongmin (Amos) Jung
 
 #!/usr/bin/env node
 // 새 글 파일을 src/content/blog/ 에 만듭니다.

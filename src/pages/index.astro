@@ -1,6 +1,6 @@
 ---
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Thoys Inc.
+// Copyright (c) 2026 Jongmin (Amos) Jung
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -25,7 +25,7 @@ const recent = (await getPosts()).slice(0, 5);
 				url: Astro.site?.toString(),
 				description: SITE_DESCRIPTION,
 				inLanguage: ['ko', 'en'],
-				publisher: { '@type': 'Organization', name: 'Thoys Inc', url: 'https://www.thoysinc.com/' },
+				publisher: { '@type': 'Organization', name: 'Thoys', url: 'https://www.thoysinc.com/' },
 			}}
 		/>
 		<style>
