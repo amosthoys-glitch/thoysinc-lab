@@ -39,6 +39,19 @@ The possible results:
 7. **Monitor and report** — turn on logging and review it regularly. Where OT devices have no logs or odd formats, capture the network traffic between them
 8. **Review setpoint ranges** — set sensible limits on temperature setpoints and alert when something goes outside them
 
+## For a small store, start here
+
+**1. Questions for your refrigeration vendor.** The vendor usually installs and manages the controllers, so store IT often doesn't know how they're set up. Here are the eight items from the guidance, turned into questions.
+
+- Can anyone reach the controller's interface **directly from the internet**? How does the vendor connect for remote management (VPN, vendor cloud, something else)?
+- Is the controller on the **same network as the POS and office PCs**?
+- Have the **default passwords** been changed? Who holds the accounts?
+- What **firmware version** is it on, and who updates it and when? Is any of it end-of-life?
+- Where is the **configuration backup**, and has anyone tested a restore?
+- When a setpoint goes out of range, **who gets the alert**?
+
+**2. A free outside scan.** CISA's **Cyber Hygiene Vulnerability Scanning** is **available at no cost**. It continuously scans internet-accessible, public static IPv4 addresses and sends weekly reports, plus ad-hoc alerts for urgent findings. It's open to U.S. federal, state, local, tribal and territorial governments and to **public and private sector critical infrastructure organizations**. To sign up, email **vulnerability@cisa.dhs.gov** with the subject "Requesting Cyber Hygiene Services". CISA says scanning typically starts within three business days of sign-up, with reports within two weeks.
+
 ## A note from me
 
 Grocery refrigeration is temperature-sensitive, and without monitoring the product losses can be enormous. That's why, when I worked in supermarkets, the refrigeration manager was always checking the units throughout the day.
@@ -49,4 +62,5 @@ I wrote about how store IT works in [A Month to Open a Store — and IT Stands B
 
 ## Sources
 
+- [CISA, Cyber Hygiene Services](https://www.cisa.gov/cyber-hygiene-services) — free vulnerability scanning, eligibility, how to sign up
 - [CISA, U.S. Government Partners Urge Hardening of Industrial Refrigeration and Cold Chain Monitoring Systems (2026-11-05)](https://www.cisa.gov/resources-tools/resources/us-government-partners-urge-hardening-industrial-refrigeration-and-cold-chain-monitoring-systems)

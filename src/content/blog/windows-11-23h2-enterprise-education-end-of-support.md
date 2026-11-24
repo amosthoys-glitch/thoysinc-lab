@@ -44,11 +44,25 @@ Home·Pro는 기간이 짧아요. 같은 문서 기준으로 **25H2는 2027-10-1
 
 관리 도구(Intune, 자산 관리 도구 등)를 쓴다면 거기서 버전별로 대수를 뽑아 보는 게 빨라요.
 
+## 23H2에서 올리는 길
+
+Microsoft 문서 기준으로 정리하면 이래요.
+
+- **23H2 → 24H2는 OS를 통째로 바꾸는 업데이트**예요. 24H2 문서에 "full OS swap"이라 enablement package가 없다고 적혀 있어요. 그래서 시간이 걸리고, 다운로드 크기도 커요. 몇 대씩 나눠서 올리는 게 좋아요
+- 24H2로 가려면 23H2에 **2024년 5월 비보안 미리보기 업데이트(또는 그 뒤 업데이트)** 가 깔려 있어야 해요. 오래 업데이트를 안 한 PC는 누적 업데이트부터 올려요
+- **24H2 → 25H2는 enablement package**예요. 이미 깔려 있는 기능을 켜는 작은 업데이트라 금방 끝나요. 그래서 23H2 PC는 **24H2로 한 번 크게 올리고, 25H2는 그 뒤에 빠르게** 가는 순서가 현실적이에요
+- **26H1은 24H2·25H2 PC에 제자리 업데이트로 나오지 않아요**(Windows release information 문서). 기존 PC의 목표는 25H2나 26H2로 잡아요
+
+## 자주 하는 실수: 정책으로 버전을 묶어 둔 경우
+
+업데이트를 해도 PC가 23H2에 머문다면, 예전에 걸어 둔 **대상 버전 정책**을 먼저 봐요. 그룹 정책 이름은 **"Select the target Feature Update version"**, Intune·MDM에서는 **TargetReleaseVersion**과 **ProductVersion**이에요. Microsoft 문서에 따르면 이 정책은 PC를 지정한 버전으로 **옮기거나 그 버전에 머물게** 해요. 여기에 23H2가 적혀 있으면 PC는 그대로 23H2에 남아요. 24H2 이상으로 바꾸거나 정책을 풀어 주세요. 두 값은 같이 설정해야 동작해요.
+
 ## 이번 주 할 일
 
 - [ ] 23H2로 남아 있는 PC가 몇 대인지 뽑아요
 - [ ] 24H2 이상으로 올릴 순서를 정해요. 업무 영향이 적은 PC로 먼저 시험해요
 - [ ] 24H2는 Enterprise·Education 기준 **2027-10-13**까지예요. 올리는 김에 25H2나 26H2로 갈지 같이 정해요
+- [ ] 그룹 정책·Intune의 **대상 버전(TargetReleaseVersion)** 이 23H2로 묶여 있지 않은지 봐요
 - [ ] Home·Pro가 섞여 있다면 **24H2는 이미 끝났다**는 점을 기억해요
 
 ## 운영자 한마디
@@ -59,3 +73,7 @@ Home·Pro는 기간이 짧아요. 같은 문서 기준으로 **25H2는 2027-10-1
 
 - [Microsoft Lifecycle, Windows 11 Enterprise and Education](https://learn.microsoft.com/en-us/lifecycle/products/windows-11-enterprise-and-education)
 - [Microsoft Lifecycle, Windows 11 Home and Pro](https://learn.microsoft.com/en-us/lifecycle/products/windows-11-home-and-pro)
+- [Microsoft Learn, What's new in Windows 11, version 24H2](https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-24h2) — full OS swap, 2024년 5월 업데이트 조건
+- [Microsoft Learn, What's new in Windows 11, version 25H2](https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2) — 24H2에서 enablement package
+- [Microsoft Learn, Windows 11 release information](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information) — 26H1 제자리 업데이트 없음
+- [Microsoft Learn, Policy CSP – Update (TargetReleaseVersion, ProductVersion)](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-update#targetreleaseversion)

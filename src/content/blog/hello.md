@@ -5,6 +5,7 @@ pubDate: 'Aug 22 2026'
 lang: 'ko'
 translation: 'en/hello'
 tags: ['meta']
+draft: true
 ---
 
 AI 요약이 검색 결과 위를 덮으면서, "Windows Server DNS 설정법" 같은 글은 클릭 없이 소비됩니다. 문서를 정리해 옮겨 적는 블로그는 이제 존재 이유가 없습니다.

@@ -39,6 +39,19 @@ CISA, FBI, 보건복지부(HHS), 농무부(USDA), 교통부(DoT)가 **11월 5일
 7. **감시와 보고** — 로그를 켜고 정기적으로 봐요. OT 장비 로그가 없거나 형식이 제각각이면 장비 사이 네트워크 트래픽을 모아요
 8. **설정값 범위 점검** — 온도 설정값(setpoint)에 합리적인 한계를 두고, 벗어나면 알림이 오게 해요
 
+## 작은 매장이라면 이것부터
+
+**1. 냉장 장비 업체에 물어볼 것** — 컨트롤러는 보통 냉장 업체가 설치하고 관리해서, 매장 IT가 설정을 모르는 경우가 많아요. 권고문 8가지를 질문으로 바꾸면 이래요.
+
+- 컨트롤러 화면에 **인터넷에서 바로 들어올 수 있나요?** 원격 관리는 어떤 방법(VPN, 업체 클라우드 등)으로 하나요?
+- 컨트롤러가 **매장 POS·업무망과 같은 네트워크**에 있나요?
+- **기본 비밀번호**를 바꿨나요? 누가 계정을 갖고 있나요?
+- **펌웨어 버전**은 무엇이고, 업데이트는 누가 언제 하나요? 단종 장비는 없나요?
+- **설정 백업**은 어디에 있고, 복구해 본 적이 있나요?
+- 온도 설정값이 범위를 벗어나면 **누구에게 알림**이 가나요?
+
+**2. 밖에서 보이는지 무료로 검사 받기** — CISA는 **Cyber Hygiene Vulnerability Scanning**을 **무료**로 해 줘요. 인터넷에서 접근할 수 있는 고정 공인 IPv4 주소를 계속 검사하고, 매주 보고서와 급한 문제는 바로 알림을 보내요. 대상은 미국의 연방·주·지방 정부와 **공공·민간 핵심 기반 시설(critical infrastructure) 조직**이에요. 신청은 **vulnerability@cisa.dhs.gov**로 제목을 "Requesting Cyber Hygiene Services"로 해서 메일을 보내면 돼요. CISA 안내로는 보통 가입 후 3영업일 안에 검사가 시작되고, 2주 안에 보고서가 와요.
+
 ## 운영자 한마디
 
 마트 냉장 장비는 온도가 민감해서, 모니터링을 하지 않으면 물건 손실이 엄청나요. 그래서 제가 마트에서 일할 때도 냉동 관리자가 항상 수시로 점검했어요.
@@ -49,4 +62,5 @@ CISA, FBI, 보건복지부(HHS), 농무부(USDA), 교통부(DoT)가 **11월 5일
 
 ## 출처
 
+- [CISA, Cyber Hygiene Services](https://www.cisa.gov/cyber-hygiene-services) — 무료 취약점 검사, 대상, 신청 메일
 - [CISA, U.S. Government Partners Urge Hardening of Industrial Refrigeration and Cold Chain Monitoring Systems (2026-11-05)](https://www.cisa.gov/resources-tools/resources/us-government-partners-urge-hardening-industrial-refrigeration-and-cold-chain-monitoring-systems)

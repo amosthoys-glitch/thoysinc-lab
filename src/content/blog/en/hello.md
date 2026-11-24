@@ -5,6 +5,7 @@ pubDate: 'Aug 22 2026'
 lang: 'en'
 translation: 'hello'
 tags: ['meta']
+draft: true
 ---
 
 Now that AI summaries sit on top of search results, a post like "How to configure DNS on Windows Server" gets consumed without a click. A blog that tidies up documentation and copies it out has no reason to exist anymore.
