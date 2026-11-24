@@ -1,6 +1,6 @@
 ---
-title: '[November Patch Tuesday] An Outlook Zero-Day and Your Domain Controllers — What to Patch First'
-description: 'Only one flaw in November''s Patch Tuesday is being exploited: an Outlook NTLM leak. But Active Directory, LDAP and Exchange also got serious fixes, so domain controllers come first on the server side. Scope, KB numbers and order.'
+title: 'November 2026 Patch Tuesday: Outlook Zero-Day First, Then DCs'
+description: 'November 2026 Patch Tuesday: one exploited flaw, Outlook NTLM leak CVE-2026-124194 (CISA KEV). Patch Office first, then domain controllers and Exchange SE.'
 pubDate: 'Nov 11 2026'
 lang: 'en'
 translation: 'hotissue-2026-11-patch-tuesday'
@@ -10,6 +10,8 @@ tags: ['security', 'hot-issue', 'patch-tuesday', 'outlook', 'active-directory', 
 > Scope: Microsoft's November 10, 2026 security updates · Sources are at the end
 >
 > Affects: Outlook (Microsoft 365 Apps, Office LTSC 2021 and 2024), Windows Server domain controllers, Exchange Server
+
+**Short answer:** install the Outlook (Office) update for CVE-2026-124194 on every PC first, then patch domain controllers one at a time, then Exchange SE (KB5133453).
 
 This month's release is large. Depending on how you count, Tenable puts it at 1,093 CVEs, and BleepingComputer at 1,235 including 142 Edge (Chromium) flaws. The order matters more than the total: **only one flaw is being exploited**, and a good share of the ones marked "exploitation more likely" sit on **domain controllers and Exchange**.
 
@@ -119,6 +121,8 @@ On the client side: Windows 11 24H2, 25H2 and 26H2 get **KB5132061**, 23H2 gets 
 2. **Domain controllers** — AD DS and LDAP. One at a time, checking replication
 3. **Exchange SE** — KB5133453 if you run it on-premises
 4. Everything else on your normal schedule
+
+Before you take a DC down for patching, [AD Home Lab, Part 5: Moving FSMO Roles](/blog/en/adlab-05-fsmo/) shows how to check which DC holds which role. For the rest of this month's urgent fixes, see [Alpine SSH, a Chrome zero-day and Zyxel switches](/blog/en/hotissue-2026-11-openssh-chrome-zyxel/).
 
 ## A note from me
 
