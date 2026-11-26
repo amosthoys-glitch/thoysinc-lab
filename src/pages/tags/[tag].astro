@@ -18,12 +18,17 @@ export async function getStaticPaths() {
 
 type Props = { tag: string; posts: Post[] };
 const { tag, posts } = Astro.props;
+// 검색 결과용 설명: 태그 이름만으로는 너무 짧아(Bing 지적, 2026-11-25) 최근 글 제목을 하나 붙입니다. 160자를 넘으면 제목은 뺍니다.
+const latest = [...posts].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())[0];
+const baseDescription = `#${tag} 태그가 달린 IT 블로그 글 ${posts.length}편을 모았습니다. 관리자 실무에서 직접 부딪힌 일을 기록한 글입니다.`;
+const withTitle = `#${tag} 태그가 달린 IT 블로그 글 ${posts.length}편을 모았습니다. 최근 글은 「${latest?.data.title}」이고, 관리자 실무에서 직접 부딪힌 일을 기록한 글입니다.`;
+const metaDescription = latest && [...withTitle].length <= 160 ? withTitle : baseDescription;
 ---
 
 <!doctype html>
 <html lang="ko">
 	<head>
-		<BaseHead ads={false} title={`#${tag}`} description={`${tag} 태그가 달린 글 ${posts.length}개.`} />
+		<BaseHead ads={false} title={`#${tag}`} description={metaDescription} />
 		<style>
 			main {
 				width: 800px;
