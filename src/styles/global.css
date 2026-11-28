@@ -18,9 +18,19 @@
 	--box-shadow:
 		0 2px 6px rgba(var(--gray), 25%), 0 8px 24px rgba(var(--gray), 33%),
 		0 16px 32px rgba(var(--gray), 33%);
+	/* 밝은 화면 고정(2026-11-28 디자인 1단계, 사용자 "1단계만 지금"). */
+	color-scheme: light;
+}
+/* 제목은 한글 단어 중간에서 끊지 않고, 줄 길이를 고르게 나눠요(디자인 1단계). */
+h1,
+h2,
+h3 {
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	text-wrap: balance;
 }
 body {
-	font-family: 'Pretendard', 'Segoe UI Variable Text', 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo',
+	font-family: 'Pretendard Variable', 'Pretendard', 'Segoe UI Variable Text', 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo',
 		system-ui, sans-serif;
 	word-break: keep-all;
 	margin: 0;
