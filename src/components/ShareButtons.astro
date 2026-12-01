@@ -5,8 +5,8 @@
 interface Props { variant: 'life' | 'it' | 'www'; lang?: 'ko' | 'en'; title: string }
 const { variant, lang = 'ko', title } = Astro.props;
 const T = lang === 'en'
-	? { label: 'Share this', share: 'Share', copy: 'Copy link', done: 'Copied', doneSr: 'Link copied', fail: 'Press and hold the address bar to copy the link.' }
-	: { label: '이 글 나누기', share: '공유', copy: '링크 복사', done: '복사했어요', doneSr: '링크를 복사했어요', fail: '주소를 길게 눌러 복사해 주세요.' };
+	? { label: 'Share this', share: 'Share', copy: 'Copy link', done: 'Copied', doneSr: 'Link copied', fail: 'Press and hold the address bar to copy the link.', kakao: 'In KakaoTalk, use the menu (⋮ or ⋯) → Share.' }
+	: { label: '이 글 나누기', share: '공유', copy: '링크 복사', done: '복사했어요', doneSr: '링크를 복사했어요', fail: '주소를 길게 눌러 복사해 주세요.', kakao: "카톡에서는 메뉴(⋮ 또는 ⋯)의 '공유하기'로 보낼 수 있어요" };
 const ICON = {
 	share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11"/><path d="M7.5 8 12 3.5 16.5 8"/><path d="M8 11.5H6.5A1.5 1.5 0 0 0 5 13v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-6a1.5 1.5 0 0 0-1.5-1.5H16"/></svg>',
 	link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1.2 1.2"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1.2-1.2"/></svg>',
@@ -16,6 +16,7 @@ const ICON = {
 <div class={`share share--${variant}`} data-share-box data-title={title} data-done={T.done} data-done-sr={T.doneSr} data-fail={T.fail} data-check={ICON.check}>
 	<p class="share__label">{T.label}</p>
 	<div class="share__row">
+		<p class="share__kakao" data-kakao hidden>{T.kakao}</p>
 		<button class="share__btn share__btn--pri" type="button" data-share hidden><Fragment set:html={ICON.share} />{T.share}</button>
 		<button class="share__btn" type="button" data-copy><Fragment set:html={ICON.link} />{T.copy}</button>
 		<span role="status" aria-live="polite" class="share__status"></span>
@@ -33,6 +34,8 @@ const ICON = {
 		const copyBtn = box.querySelector('[data-copy]');
 		const status = box.querySelector('.share__status');
 		const fail = box.querySelector('.share__fail');
+		// 카카오톡 인앱 브라우저는 navigator.share가 없어 [공유]가 숨겨져요. 그 자리에 카톡 메뉴 안내 한 줄.
+		if (!navigator.share && /KAKAOTALK/i.test(navigator.userAgent)) box.querySelector('[data-kakao]').hidden = false;
 		if (navigator.share) {
 			shareBtn.hidden = false;
 			shareBtn.addEventListener('click', () => {
@@ -107,6 +110,8 @@ const ICON = {
 .share__status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .share__fail { margin: 10px 0 0; font-size: 15px; word-break: break-all; user-select: all; -webkit-user-select: all; }
 .share__fail[hidden] { display: none; }
+.share .share__kakao { flex-basis: 100%; margin: 0 0 2px; font-size: 15px; opacity: .85; }
+.share .share__kakao[hidden] { display: none; }
 /* 블로그 기본 p·div 여백이 끼어들지 않게(IT 블로그에서 제목과 버튼 사이가 벌어졌어요) */
 .share .share__label { margin: 0 0 10px; }
 .share .share__row { margin: 0; }
