@@ -8,6 +8,7 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { url } from '../lib/urls';
 import AdSlot from '../components/AdSlot.astro';
+import ShareButtons from '../components/ShareButtons.astro';
 import PostMeta from '../components/PostMeta.astro';
 import { AUTHOR, LANGS, SITE_TITLE, SOCIAL } from '../consts';
 import OgDefault from '../assets/og-default.png';
@@ -137,6 +138,7 @@ const jsonLd = {
 						}
 					</div>
 					<slot />
+					<ShareButtons variant="it" lang={lang} title={title} />
 					<AdSlot />
 					<div class="post-footer">
 						<p>
