@@ -2,8 +2,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Jongmin (Amos) Jung
 // Imported by every page — global.css is pulled in here.
-// Pretendard 400·700(OFL 1.1) 직접 두기 — /fonts/pretendard/, 2026-12-07 디자인 팀 blog-fonts.md
-import '../styles/pretendard.css';
 import '../styles/global.css';
 import type { ImageMetadata } from 'astro';
 import FallbackImage from '../assets/og-default.png';
@@ -48,6 +46,7 @@ const {
 } = Astro.props;
 const showAds = adsEnabled && ads;
 
+const fontBase = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/fonts/pretendard`;
 const pageTitle = title === SITE_TITLE ? title : `${title} · ${SITE_TITLE}`;
 ---
 
@@ -108,6 +107,10 @@ const pageTitle = title === SITE_TITLE ? title : `${title} · ${SITE_TITLE}`;
 <link rel="canonical" href={canonicalURL} />
 
 <!-- Primary Meta Tags -->
+{/* Pretendard(OFL 1.1, /fonts/pretendard/) — 첫 화면을 막지 않게 700은 preload 뒤 적용, 400은 PC(900px 이상)에서만 받아요(2026-12-07 디자인 팀 blog-fonts.md 9번). */}
+<link rel="preload" href={`${fontBase}/pretendard-700.css`} as="style" onload="this.onload=null;this.rel='stylesheet'" />
+<link rel="stylesheet" href={`${fontBase}/pretendard-400.css`} media="(min-width: 900px)" />
+<noscript><link rel="stylesheet" href={`${fontBase}/pretendard-700.css`} /></noscript>
 <title>{pageTitle}</title>
 <meta name="description" content={description} />
 <meta name="naver-site-verification" content="c97dfadb878d6ce52697b24110fe2f43441aa736" />
