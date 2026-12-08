@@ -8,6 +8,9 @@
  */
 
 :root {
+	/* 글꼴(2026-12-07 디자인 팀 blog-fonts.md): 휴대폰 본문은 시스템 글꼴, PC(900px 이상) 본문은 Pretendard 400, 제목·사이트 이름(h1~h3)은 Pretendard 700 */
+	--sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", system-ui, sans-serif;
+	--display: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", system-ui, sans-serif;
 	--accent: #2337ff;
 	--accent-dark: #000d8a;
 	--black: 15, 18, 25;
@@ -22,16 +25,20 @@
 	color-scheme: light;
 }
 /* 제목은 한글 단어 중간에서 끊지 않고, 줄 길이를 고르게 나눠요(디자인 1단계). */
+@media (min-width: 900px) {
+	:root { --sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", system-ui, sans-serif; }
+}
 h1,
 h2,
 h3 {
+	font-family: var(--display);
+	font-weight: 700;
 	word-break: keep-all;
 	overflow-wrap: break-word;
 	text-wrap: balance;
 }
 body {
-	font-family: 'Pretendard Variable', 'Pretendard', 'Segoe UI Variable Text', 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo',
-		system-ui, sans-serif;
+	font-family: var(--sans);
 	word-break: keep-all;
 	margin: 0;
 	padding: 0;
