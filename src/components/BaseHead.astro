@@ -46,6 +46,7 @@ const {
 } = Astro.props;
 const showAds = adsEnabled && ads;
 
+const fontBase = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/fonts/pretendard`;
 const pageTitle = title === SITE_TITLE ? title : `${title} · ${SITE_TITLE}`;
 ---
 
@@ -63,9 +64,6 @@ const pageTitle = title === SITE_TITLE ? title : `${title} · ${SITE_TITLE}`;
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 {/* 밝은 화면 고정(디자인 1단계, 2026-11-28). */}
 <meta name="color-scheme" content="light" />
-{/* Pretendard 글꼴(OFL 1.1). 공식 README 안내 주소이고, 글자가 먼저 보이도록 font-display: swap 이 들어 있어요. */}
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="icon" type="image/svg+xml" href={url("favicon.svg")} />
 <link rel="icon" href={url("favicon.ico")} />
 <link rel="sitemap" href={url("sitemap-index.xml")} />
@@ -109,6 +107,10 @@ const pageTitle = title === SITE_TITLE ? title : `${title} · ${SITE_TITLE}`;
 <link rel="canonical" href={canonicalURL} />
 
 <!-- Primary Meta Tags -->
+{/* Pretendard(OFL 1.1, /fonts/pretendard/) — 첫 화면을 막지 않게 700은 preload 뒤 적용, 400은 PC(900px 이상)에서만 받아요(2026-12-07 디자인 팀 blog-fonts.md 9번). */}
+<link rel="preload" href={`${fontBase}/pretendard-700.css`} as="style" onload="this.onload=null;this.rel='stylesheet'" />
+<link rel="stylesheet" href={`${fontBase}/pretendard-400.css`} media="(min-width: 900px)" />
+<noscript><link rel="stylesheet" href={`${fontBase}/pretendard-700.css`} /></noscript>
 <title>{pageTitle}</title>
 <meta name="description" content={description} />
 <meta name="naver-site-verification" content="c97dfadb878d6ce52697b24110fe2f43441aa736" />
