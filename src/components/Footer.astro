@@ -1,61 +1,35 @@
 ---
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Jongmin (Amos) Jung
+// Thoys 공통 바닥글 v1 — thoys-design web/footer/parts/it-ko·en (9c0769e, 2026-12-08). 모양은 styles/footer.css.
+// 고지 글은 원문 그대로. 릴스 줄은 IT 블로그에 두지 않아요(사용자 12/8 '추천대로').
+import '../styles/footer.css';
 import { AUTHOR, SOCIAL } from '../consts';
 import { url } from '../lib/urls';
-const today = new Date();
+
+interface Props {
+	lang?: 'ko' | 'en';
+}
+const { lang = 'ko' } = Astro.props;
+const en = lang === 'en';
+const year = new Date().getFullYear();
 ---
 
-<footer>
-	<p class="disc">
-		글은 개인 경험과 홈랩 실습을 바탕으로 한 일반 정보이며, 소속 회사의 입장과 관계가 없습니다. 명령과 설정은
-		실제 환경에 적용하기 전에 시험 환경에서 먼저 확인하세요. 이 블로그는 Google AdSense 광고를 게재하며 광고
-		수익을 받습니다. As an Amazon Associate I earn from qualifying purchases — 아마존·라쿠텐 등 제휴 링크로 구매하면
-		수수료를 받을 수 있습니다(구매자 부담 없음). 대가를 받고 특정 업체를 위한 글을 쓰지 않습니다.
-	</p>
-	<p>&copy; {today.getFullYear()} {AUTHOR}</p>
-	<div class="links">
-		<a href={url("rss.xml")}>RSS</a>
-		<a href={SOCIAL.github} target="_blank" rel="noopener">GitHub</a>
-		<a href={SOCIAL.email}>Email</a>
-		<a href={url("privacy")}>개인정보처리방침</a>
-	</div>
-	<div class="links sister">
-		<span>함께 운영하는 사이트:</span>
-		<a href="https://www.thoysinc.com/">Thoys 보험 노트</a>
-		<a href="https://life.thoysinc.com/">미국살이 노트</a>
-		<a href="https://app.thoysinc.com/">가늠 (가계부·가게 장부 앱)</a>
-	</div>
+<footer class="tf" data-site="it">
+<div class="tf-in">
+<div class="tf-note">
+<p lang={en ? 'ko' : undefined}>글은 개인 경험과 홈랩 실습을 바탕으로 한 일반 정보이며, 소속 회사의 입장과 관계가 없습니다. 명령과 설정은 실제 환경에 적용하기 전에 시험 환경에서 먼저 확인하세요. 이 블로그는 Google AdSense 광고를 게재하며 광고 수익을 받습니다. As an Amazon Associate I earn from qualifying purchases — 아마존·라쿠텐 등 제휴 링크로 구매하면 수수료를 받을 수 있습니다(구매자 부담 없음). 대가를 받고 특정 업체를 위한 글을 쓰지 않습니다.</p>
+</div>
+<div class="tf-nav">
+<nav aria-label={en ? 'Site links' : '사이트 안내'}>
+<p class="tf-row"><a href={url('about/')}>{en ? 'About' : '소개'}</a><a href={SOCIAL.email}>{en ? 'Contact' : '문의'}</a><a href={url('privacy/')}>{en ? 'Privacy Policy' : '개인정보처리방침'}</a><a href={url('rss.xml')}>RSS</a><a href={SOCIAL.github}>GitHub</a></p>
+</nav>
+{en ? (
+<nav aria-label="Thoys sites"><p class="tf-h">Thoys sites</p><p class="tf-row"><a href="https://www.thoysinc.com/en/">Thoys home</a><a href="https://life.thoysinc.com/en/">미국살이 노트 (Life in the US)</a><a href="https://blog.thoysinc.com/">IT blog</a><a href="https://www.thoysinc.com/en/apps/">Apps</a></p></nav>
+) : (
+<nav aria-label="Thoys 사이트"><p class="tf-h">Thoys 사이트</p><p class="tf-row"><a href="https://www.thoysinc.com/">Thoys 홈</a><a href="https://life.thoysinc.com/">미국살이 노트</a><a href="https://blog.thoysinc.com/">IT 블로그</a><a href="https://www.thoysinc.com/apps/">앱 모음</a></p></nav>
+)}
+</div>
+<p class="tf-pw"><span class="tf-by">Powered by <img src={url('assets/brand/thoys-symbol-fill-white.svg')} alt="" width="14" height="14" /> Thoys</span><span class="tf-dot" aria-hidden="true">·</span><span>© {year} {AUTHOR}</span></p>
+</div>
 </footer>
-<style>
-	footer {
-		padding: 2em 1em 4em 1em;
-		background: linear-gradient(var(--gray-gradient)) no-repeat;
-		color: rgb(var(--gray));
-		text-align: center;
-	}
-	.disc {
-		max-width: 640px;
-		margin: 0 auto 1em !important;
-		font-size: 0.85em;
-		line-height: 1.6;
-	}
-	footer p {
-		margin: 0;
-	}
-	.links {
-		display: flex;
-		flex-wrap: wrap;
-		justify-content: center;
-		gap: 1em;
-		margin-top: 0.75em;
-	}
-	.links a {
-		color: rgb(var(--gray));
-		text-decoration: none;
-	}
-	.links a:hover {
-		color: rgb(var(--gray-dark));
-		text-decoration: underline;
-	}
-</style>

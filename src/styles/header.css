@@ -1,0 +1,44 @@
+/* Thoys 공통 머리 줄 v1 (A안: 틀만 같게, 이름은 사이트마다) — life·blog·www 보험 칼럼. 웹 디자인 팀 web/footer/ (2026-12-08, 사용자 "600 a안")
+   www 홈·/apps는 같은 모양을 자기 CSS(.top)로 이미 써요(사진 위에 떠 있는 줄). 높이·글꼴·색·간격·메뉴 자리를 이 파일과 같게 맞췄어요.
+   왼쪽 = 그 사이트 이름(글자), 가운데 = 메뉴, 오른쪽 끝 = 언어 링크 + 작은 "Thoys"(홈으로). 11/28 원칙 "제품은 자기 이름, THOYS는 보증".
+   색: 크림 줄 #FFFAF1 + 테두리, 글자 #2A2420(15.4:1). 누르는 곳 높이 44px. 휴대폰(900px 미만)은 메뉴가 둘째 줄로 내려가고 옆으로 밀어 봐요. */
+header.th {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 28px;
+  margin: 12px;
+  padding: 10px 18px 10px 22px;
+  background: rgba(255, 250, 241, .94);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(42, 36, 32, .18);
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(42, 36, 32, .08);
+  color: #2A2420;
+  font: 400 15px/1.4 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  letter-spacing: 0;
+  text-align: left;
+  word-break: keep-all;
+}
+header.th *, header.th *::before, header.th *::after { box-sizing: border-box; }
+header.th a { color: #2A2420; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+header.th a:hover { text-decoration: underline; text-underline-offset: 3px; }
+header.th a:focus-visible { outline: 2px solid #9A4B2A; outline-offset: 2px; border-radius: 6px; }
+header.th img { display: block; max-width: none; border-radius: 0; }
+header.th .th-name { font-size: 17px; font-weight: 700; }
+header.th .th-menu { display: flex; align-items: center; gap: 0 22px; margin: 0; padding: 0; }
+header.th .th-menu a { font-size: 15px; font-weight: 700; }
+header.th .th-end { display: flex; align-items: center; gap: 18px; margin-left: auto; }
+header.th .th-lang { font-size: 15px; font-weight: 700; }
+header.th .th-thoys { gap: 6px; font-size: 14px; font-weight: 700; }
+header.th .th-thoys img { width: 16px; height: 16px; }
+
+@media (max-width: 899px) {
+  header.th { border-radius: 24px; padding: 4px 12px 4px 18px; column-gap: 16px; }
+  header.th .th-menu { order: 3; flex: 1 0 100%; gap: 0 20px; margin: 0 -12px -4px -18px; padding: 0 18px; border-top: 1px solid rgba(42, 36, 32, .12); overflow-x: auto; scrollbar-width: none; }
+  header.th .th-menu::-webkit-scrollbar { display: none; }
+  header.th .th-menu:empty { display: none; }
+}
