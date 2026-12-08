@@ -28,7 +28,7 @@ const metaDescription = latest && [...withTitle].length <= 160 ? withTitle : bas
 <!doctype html>
 <html lang="ko">
 	<head>
-		<BaseHead ads={false} title={`#${tag}`} description={metaDescription} />
+		<BaseHead ads={false} noindex title={`#${tag}`} description={metaDescription} />
 		<style>
 			main {
 				width: 800px;

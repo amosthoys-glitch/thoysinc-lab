@@ -18,7 +18,8 @@ const base = process.env.SITE_BASE ?? '/';
 export default defineConfig({
 	site,
 	base,
-	integrations: [mdx(), sitemap()],
+	// 태그 목록(/tags/)은 글 없이 링크만 있는 화면이라 사이트맵에서 빼요(2026-12-07, Bing 'low-value URLs').
+	integrations: [mdx(), sitemap({ filter: (page) => !/\/tags\//.test(page) })],
 	fonts: [
 		{
 			provider: fontProviders.local(),

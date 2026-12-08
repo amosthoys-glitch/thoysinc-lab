@@ -22,6 +22,9 @@ interface Props {
 	/** 광고 코드를 넣을지. 태그 목록처럼 글 없이 링크만 있는 화면은 끕니다
 	 *  (애드센스 정책: 안내·탐색용 화면에는 광고 금지). */
 	ads?: boolean;
+	/** 검색 결과에 넣지 않을 화면(태그 목록 등). 링크는 따라가게 noindex, follow 로 둡니다.
+	 *  2026-12-07 Bing 가이드라인 21절 'low-value URLs' 대응. */
+	noindex?: boolean;
 }
 
 // 미리보기 사본(github.io)은 운영 주소를 원본으로 가리켜 중복 콘텐츠로 잡히지 않게 합니다.
@@ -86,7 +89,7 @@ const pageTitle = title === SITE_TITLE ? title : `${title} · ${SITE_TITLE}`;
 		/>
 	)
 }
-{import.meta.env.PUBLIC_NOINDEX === "true" && <meta name="robots" content="noindex, nofollow" />}
+{import.meta.env.PUBLIC_NOINDEX === "true" ? <meta name="robots" content="noindex, nofollow" /> : Astro.props.noindex && <meta name="robots" content="noindex, follow" />}
 <!-- Google Analytics: thoysinc.com 주소에서만 켭니다 (로컬 미리보기·GitHub Pages 사본 제외). -->
 <script is:inline>
 	if (location.hostname === 'thoysinc.com' || location.hostname.endsWith('.thoysinc.com')) {
