@@ -1,14 +1,19 @@
 ---
-title: 'Gave Up on Budgeting Before? I Built an App Called Ganeum, and I Need 50 Testers'
-description: 'Ganeum turns what you spend and earn into reports on its own. It works as a household budget or a small-shop ledger. I am looking for the first 50 testers before the official launch.'
+title: 'A Budget App With No Bank Account and No Sign-Up: I Built Ganeum, Now on Google Play'
+description: 'Ganeum turns what you spend and earn into reports on its own. No bank account, no sign-up, no ads. The household budget is free, and the Android app is now on Google Play.'
 pubDate: 'Nov 16 2026'
+updatedDate: 'Dec 10 2026'
 lang: 'en'
-heroImage: '../../../assets/ganeum/testers-cover-en.jpg'
-tags: ['ganeum', 'budget-app', 'small-business', 'beta-testers', 'schedule-c']
+heroImage: '../../../assets/ganeum/launch-cover-en.jpg'
+tags: ['ganeum', 'budget-app', 'small-business', 'bookkeeping', 'android', 'schedule-c']
 draft: false
 ---
 
-**Short version:** I'm looking for the **first 50 testers** for **Ganeum**, a budget and shop-ledger app I built myself. Use it for **2 weeks and send feedback twice**, and you'll get a **code for 3 months of the Shop Ledger free** at launch. Apply by **December 31** by emailing your name, phone type and email address to **info@thoysinc.com**. You can already try the app at [app.thoysinc.com](https://app.thoysinc.com).
+**Short version:** **Ganeum**, the budget and shop-ledger app I built myself, is now **on Google Play** (released December 10). The household budget is **free**. The Shop Ledger is **free for 15 days**, then $7.99 a month. There's no sign-up, no bank account to link and no ads. The iPhone app is still in Apple's review.
+
+→ [Get Ganeum on Google Play](https://play.google.com/store/apps/details?id=com.thoysinc.ganeum&referrer=utm_source%3Ditblog%26utm_medium%3Dblog%26utm_campaign%3Dganeum-launch-en)
+
+Want a look before you install anything? Try it on the web at [app.thoysinc.com](https://app.thoysinc.com/en/).
 
 ## Why I built it
 
@@ -16,7 +21,7 @@ With a budget, writing things down is the easy part. Making sense of them is the
 
 I work in IT here in the US, and I've built reports at work. I used that experience to make an app where entry is three fields and the reports take care of themselves. It's called **Ganeum** (가늠), a Korean word for sizing up how things stand.
 
-## For personal use: a household budget
+## At home: a simple budget app
 
 Just enter spending or income, the amount and the item. A single line like "lunch 14.50 yesterday" works too. Your income and spending this month, money left over, spending by category and the monthly trend are all put together for you.
 
@@ -28,9 +33,9 @@ There's also a **forecast**. It looks at the same days in the last three months 
 
 You can view amounts in dollars and won side by side, which helps families with money moving between the US and Korea.
 
-## For a small business: a shop ledger
+## At work: a bookkeeping app for a small shop
 
-If you run a small shop or business in the US, just enter sales and costs. The report shows profit and margin, sales by weekday, sales by customer and your best sellers. At the top you get a plain-sentence summary like "profit this month is X, sales are down Y% from last month."
+If you run a small shop or business in the US, just enter sales and costs. In the app this is called the **Shop Ledger**. The report shows profit and margin, sales by weekday, sales by customer and your best sellers. At the top you get a plain-sentence summary like "profit this month is X, sales are down Y% from last month."
 
 ![Sample Ganeum shop ledger report: at-a-glance summary, sales, costs, profit, month-end forecast, monthly sales and costs chart](../../../assets/ganeum/business-report-en.jpg)
 
@@ -44,25 +49,33 @@ To be clear, Ganeum is not a tax or accounting service, and I'm not a tax prepar
 
 Even if you photograph your receipts, it's nice to keep the paper originals in one place. An <a href="https://www.amazon.com/s?k=accordion+file+organizer&tag=thoysinc-20" target="_blank" rel="sponsored noopener">accordion file organizer</a> makes it easy to sort them by month.
 
-## Your records stay on your device
+## No bank account, no sign-up, no ads
 
-No sign-up, no ads, no bank connection. What you enter is never sent to a Ganeum server. It stays on your own phone or PC. Just make a backup file when you switch devices.
+You don't link a bank account or a card. You type in what you spend and earn. There's no sign-up and there are no ads, and what you enter is never sent to our servers. That also means you should make a backup file before you switch phones.
+
+The Android app works in English, Korean, Spanish and Vietnamese. (The web version doesn't have Spanish yet.)
 
 ## Pricing
 
-The household budget is free. Importing card or bank spreadsheets (Personal Plus) is a one-time $4.99. The Shop Ledger is $7.99 a month or $69.99 a year after a 15-day free trial. These are US prices, and you pay and cancel through the app store you installed from.
+| | Price | For |
+|---|---|---|
+| Household budget | Free | Keeping track of home spending |
+| Personal Plus | $4.99, one time | Importing card or bank spreadsheets |
+| Shop Ledger | Free for 15 days, then $7.99/month or $69.99/year | Running a shop or a small business |
 
-## Tester details
+These are US prices. On Android, you pay and cancel through Google Play.
 
-I'm looking for people who will actually use it before launch and tell me honestly what they think. Shop owners are especially welcome, but using it only as a household budget is fine too.
+## Where to get it
 
-- **Spots:** first 50 people, sign-ups close December 31, 2026
-- **What you do:** install the app from your invite and keep it for at least 14 days, and send feedback twice (once in week 1 and once in week 2; short is fine)
-- **What you get:** every feature free during the test, and a code for 3 months of the Shop Ledger free at launch once you meet the conditions
-- **How to apply:** email your name, phone type (iPhone or Android) and email address to info@thoysinc.com. For iPhone, use your Apple Account email; for Android, use the Gmail address signed in to the Play Store, so I can send the invite.
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=com.thoysinc.ganeum&referrer=utm_source%3Ditblog%26utm_medium%3Dblog%26utm_campaign%3Dganeum-launch-en), in the US, South Korea and Vietnam
+- **iPhone:** waiting for Apple's review. I'll update this post when it's out. Until then you can use it [on the web](https://app.thoysinc.com/en/)
 
-I won't ask for star ratings or reviews, and I won't ask you to send screenshots or records. Full terms are at [app.thoysinc.com](https://app.thoysinc.com/en/#testers).
+## If you were a tester
 
-It hasn't officially launched yet, so there will be rough edges. Please try it and tell me what bugs you. That helps more than anything.
+This post started out as a call for testers. I had said sign-ups would stay open until December 31, but the app has launched, so **I've closed them early**. Thank you to everyone who tried it and wrote back.
 
-*There's a Korean version of this post on my life blog: [가계부 쓰다 말다 하셨다면: 직접 만든 앱 가늠, 테스터 50분을 모집해요](https://life.thoysinc.com/ganeum-app-testers/).*
+**The promise to people who already joined still stands.** If you used the app for at least 14 days and sent feedback twice, you get a **code for 3 months of the Shop Ledger free**. Questions? Email info@thoysinc.com.
+
+If something bugs you, please write to the same address. That helps more than anything.
+
+*There's a Korean version of this post on my life blog: [미국 가계부 앱, 직접 만들었어요 — 가늠이 Google Play에 나왔어요](https://life.thoysinc.com/ganeum-app-testers/).*
