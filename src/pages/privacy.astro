@@ -5,6 +5,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { SOCIAL } from '../consts';
+import { url } from '../lib/urls';
 
 // 내용이 바뀌면 이 날짜를 함께 고칩니다.
 const UPDATED = '2026년 11월 7일';
@@ -32,7 +33,7 @@ const email = SOCIAL.email.replace(/^mailto:/, '');
 		<Header />
 		<main>
 			<h1>개인정보처리방침</h1>
-			<p class="updated">최종 수정일: {UPDATED}</p>
+			<p class="updated">최종 수정일: {UPDATED} · <a href={url('en/privacy/')} hreflang="en" lang="en">English</a></p>
 			<p>
 				blog.thoysinc.com(이하 "이 블로그")은 방문자의 개인정보를 소중히 다룹니다. 이 문서는 이 블로그가 어떤 정보를 어떻게
 				다루는지 설명합니다.

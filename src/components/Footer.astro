@@ -26,7 +26,7 @@ const year = new Date().getFullYear();
 </div>
 <div class="tf-nav">
 <nav aria-label={en ? 'Site links' : '사이트 안내'}>
-<p class="tf-row"><a href={url('about/')}>{en ? 'About' : '소개'}</a><a href={SOCIAL.email}>{en ? 'Contact' : '문의'}</a><a href={url('privacy/')}>{en ? 'Privacy Policy' : '개인정보처리방침'}</a><a href={url('rss.xml')}>RSS</a><a href={SOCIAL.github}>GitHub</a></p>
+<p class="tf-row"><a href={url('about/')}>{en ? 'About' : '소개'}</a><a href={SOCIAL.email}>{en ? 'Contact' : '문의'}</a><a href={url(en ? 'en/privacy/' : 'privacy/')}>{en ? 'Privacy Policy' : '개인정보처리방침'}</a><a href={url('rss.xml')}>RSS</a><a href={SOCIAL.github}>GitHub</a></p>
 </nav>
 {en ? (
 <nav aria-label="Thoys sites"><p class="tf-h">Thoys sites</p><p class="tf-row"><a href="https://www.thoysinc.com/en/">Thoys home</a><a href="https://life.thoysinc.com/en/">미국살이 노트 (Life in the US)</a><a href="https://blog.thoysinc.com/">IT blog</a><a href="https://www.thoysinc.com/en/apps/">Apps</a></p></nav>
