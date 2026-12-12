@@ -9,7 +9,7 @@ tags: ['barcode-scanner', 'eyoyo', 'excel', 'inventory', 'amazon-review']
 draft: false
 ---
 
-<p><small>이 글에는 제휴 링크가 있으며, 구매 시 블로그가 수수료를 받을 수 있습니다(가격은 같습니다).</small></p>
+<p class="aff-note">이 글에는 제휴 링크가 있으며, 구매 시 블로그가 수수료를 받을 수 있습니다(가격은 같습니다). 아마존 어소시에이트로서 조건에 맞는 구매에서 수수료를 받습니다: <span lang="en">As an Amazon Associate I earn from qualifying purchases.</span></p>
 
 **바쁘면 이것만:** 회사에서 들어온 상자 재고를 정리할 때 **Eyoyo 미니 1D 바코드 스캐너**를 써요. Amazon에서 사서 쓰고 있는데, **엑셀에서 바코드를 읽어서 텍스트로 바꾸는 작업이 너무 편해요.** 다만 이 모델은 **1D 바코드만** 읽어요. QR 코드나 휴대폰 화면 속 바코드는 못 읽어요. 엑셀에서는 바코드 칸을 **미리 텍스트 형식으로** 맞춰 두면 앞자리 0이 사라지지 않아요.
 

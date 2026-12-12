@@ -10,7 +10,7 @@ tags: ['usb-c', 'cable', 'cisco', 'room-bar-pro', 'meeting-room', 'amazon-review
 draft: false
 ---
 
-<p><small>이 글에는 제휴 링크가 있으며, 구매 시 블로그가 수수료를 받을 수 있습니다(가격은 같습니다).</small></p>
+<p class="aff-note">이 글에는 제휴 링크가 있으며, 구매 시 블로그가 수수료를 받을 수 있습니다(가격은 같습니다). 아마존 어소시에이트로서 조건에 맞는 구매에서 수수료를 받습니다: <span lang="en">As an Amazon Associate I earn from qualifying purchases.</span></p>
 
 **바쁘면 이것만:** 회의실 장비 **Cisco Room Bar Pro**에 노트북을 연결할 **긴 USB-C 케이블**이 필요해서, Amazon에서 찾은 **Silkland 15ft 케이블**을 골랐어요. **연결하자마자 Cisco 장비가 인식하고 비디오와 오디오가 바로 전달됐어요.** 다만 상품 설명과는 좀 다르게, 제가 보기에는 **선명도가 조금 떨어지는 느낌**이에요. 케이블에 "8K"라고 적혀 있어도, 장비가 받는 해상도는 **최대 4K 30fps**라서 그 이상은 기대하기 어려워요.
 

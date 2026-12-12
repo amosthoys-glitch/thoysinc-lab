@@ -12,7 +12,7 @@ draft: false
 >
 > Affects: organizations running Puppet Enterprise or Puppet Core (open-source Puppet Server) themselves
 
-<p><small>This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you.</small></p>
+<p class="aff-note">This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
 
 **Short version:** If you run Puppet, check now that you're on **Puppet Enterprise 2026.0.1 / 2025.12.1 / 2023.8.13**, or **Puppet Core 9.1.3 / 8.22.2** or later. If not, upgrade right away. CISA added this flaw to its Known Exploited Vulnerabilities (KEV) catalog on **November 17**, and the federal deadline is **December 1**. If your CA **autosigns** certificate requests, it's even more urgent.
 

@@ -11,7 +11,7 @@ tags: ['security', 'hot-issue', 'ot', 'retail', 'grocery', 'refrigeration']
 >
 > Affects: temperature controllers and refrigeration monitoring systems in grocery stores, cold storage and refrigerated transport
 
-<p><small>This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you.</small></p>
+<p class="aff-note">This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
 
 **Short version:** If a refrigeration or freezer controller is **reachable straight from the internet**, close it off now. Put these devices on an **OT-only VLAN separate from the store's business network**, **change default passwords**, and **update the firmware**. The warning is that attackers can change settings remotely and force units into **nonstop heating and defrost cycles**.
 

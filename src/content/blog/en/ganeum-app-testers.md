@@ -45,7 +45,7 @@ You can snap receipts with your phone and attach them to each entry. At year-end
 
 To be clear, Ganeum is not a tax or accounting service, and I'm not a tax preparer or a CPA. The tax-line suggestions and the ZIP are just a summary of what you entered, so please confirm filing and deduction decisions with a licensed tax professional.
 
-<p class="aff-note">This post contains an affiliate link. If you buy through it, the blog may earn a commission at no extra cost to you.</p>
+<p class="aff-note">This post contains an affiliate link. If you buy through it, the blog may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
 
 Even if you photograph your receipts, it's nice to keep the paper originals in one place. An <a href="https://www.amazon.com/s?k=accordion+file+organizer&tag=thoysinc-20" target="_blank" rel="sponsored noopener">accordion file organizer</a> makes it easy to sort them by month.
 

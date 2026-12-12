@@ -12,7 +12,7 @@ draft: false
 >
 > 대상: Puppet Enterprise, Puppet Core(오픈소스 Puppet Server)를 직접 운영하는 곳
 
-<p><small>이 글에는 제휴 링크가 있으며, 구매 시 블로그가 수수료를 받을 수 있습니다(가격은 같습니다).</small></p>
+<p class="aff-note">이 글에는 제휴 링크가 있으며, 구매 시 블로그가 수수료를 받을 수 있습니다(가격은 같습니다). 아마존 어소시에이트로서 조건에 맞는 구매에서 수수료를 받습니다: <span lang="en">As an Amazon Associate I earn from qualifying purchases.</span></p>
 
 **바쁘면 이것만:** Puppet을 쓰고 있다면 **Puppet Enterprise 2026.0.1 / 2025.12.1 / 2023.8.13**, 또는 **Puppet Core 9.1.3 / 8.22.2** 이상인지 지금 확인하세요. 그보다 낮으면 바로 올려야 해요. CISA가 **11월 17일** 실제 공격에 쓰이는 취약점 목록(KEV)에 올렸고, 연방 기관 조치 기한은 **12월 1일**이에요. CA가 인증서 요청을 **자동 서명(autosign)** 하게 해 두었다면 더 급해요.
 

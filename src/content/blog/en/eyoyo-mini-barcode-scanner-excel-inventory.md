@@ -9,7 +9,7 @@ tags: ['barcode-scanner', 'eyoyo', 'excel', 'inventory', 'amazon-review']
 draft: false
 ---
 
-<p><small>This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you.</small></p>
+<p class="aff-note">This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
 
 **Short version:** I use an **Eyoyo Mini 1D barcode scanner** when sorting incoming boxes into inventory at work. I bought it on Amazon, and **reading barcodes into Excel as text is so easy with it.** Keep in mind this model reads **1D barcodes only**. It cannot read QR codes or barcodes shown on a phone screen. In Excel, set the barcode column to **Text before you scan** so leading zeros are not dropped.
 

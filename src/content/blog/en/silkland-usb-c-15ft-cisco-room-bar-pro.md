@@ -10,7 +10,7 @@ tags: ['usb-c', 'cable', 'cisco', 'room-bar-pro', 'meeting-room', 'amazon-review
 draft: false
 ---
 
-<p><small>This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you.</small></p>
+<p class="aff-note">This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
 
 **Short version:** I needed a **long USB-C cable** to connect a laptop to the **Cisco Room Bar Pro** in a meeting room, so I picked a **Silkland 15 ft cable** I found on Amazon. **As soon as I plugged it in, the Cisco device recognized it and video and audio came through right away.** That said, unlike the product description, **sharpness felt a little lower** to my eye. Even if a cable says "8K," the device accepts **up to 4K at 30 fps**, so do not expect more than that.
 

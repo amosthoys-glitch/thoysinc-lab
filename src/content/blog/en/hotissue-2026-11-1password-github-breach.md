@@ -12,7 +12,7 @@ draft: false
 >
 > Affects: anyone using 1Password at work or at home, and anyone managing a company GitHub organization
 
-<p><small>This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you.</small></p>
+<p class="aff-note">This post contains affiliate links; the blog may earn a commission on purchases at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
 
 **Short version:** The passwords in your 1Password vaults and the keys that protect them are **safe**, and 1Password says there's **nothing you need to change** in your account. What did leak, for some customers, is account information such as names, emails and last sign-in times. That means **phishing emails, texts and calls pretending to be 1Password invitations or account recovery** are likely. Admins, tell your staff today. This incident started with **one employee's GitHub account**, so it's also a good moment to review your own GitHub organization's personal access token (PAT) policy.
 
