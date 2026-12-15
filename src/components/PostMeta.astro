@@ -19,7 +19,7 @@ const { pubDate, updatedDate, lang, tags = [], draft = false } = Astro.props;
 <div class="meta">
 	<span class="lang" data-lang={lang}>{LANGS[lang].short}</span>
 	<FormattedDate date={pubDate} />
-	{updatedDate && <span class="updated">· 수정 <FormattedDate date={updatedDate} /></span>}
+	{updatedDate && <span class="updated">· {lang === 'en' ? 'Updated' : '수정'} <FormattedDate date={updatedDate} /></span>}
 	{draft && <span class="draft">DRAFT</span>}
 	{
 		tags.length > 0 && (

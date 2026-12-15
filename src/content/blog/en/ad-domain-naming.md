@@ -1,7 +1,8 @@
 ---
-title: 'Home Lab AD Domain Names: Where Picking .local Gets You Stuck Later'
-description: 'What I learned after starting with thoyslab.local — mDNS conflicts, no public certificates, and what it costs to rename a domain.'
+title: 'Home Lab AD Domain Names: .local vs. a Lab Domain You Own'
+description: 'Should a home lab AD domain end in .local? The problems with .local (mDNS conflicts, no public certificates) and why a subdomain of a domain you own works better.'
 pubDate: 'Nov 07 2026'
+updatedDate: 'Dec 15 2026'
 lang: 'en'
 translation: 'ad-domain-naming'
 tags: ['active-directory', 'dns', 'homelab']
@@ -33,9 +34,9 @@ In a home lab you can stand up a private CA (AD CS), and that is good practice i
 
 Microsoft has long recommended "a subdomain of a public domain you own."
 
-## So what should you use?
+## What should you name a home lab domain?
 
-If the domain you own is `thoysinc.com`:
+Use a subdomain of a public domain you own, such as `ad.yourdomain.com`, instead of a `.local` domain. If the domain you own is `thoysinc.com`:
 
 ```
 ad.thoysinc.com
