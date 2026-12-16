@@ -1,15 +1,17 @@
 ---
-title: 'A Budget App With No Bank Account and No Sign-Up: I Built Ganeum, Now on Google Play'
-description: 'Ganeum turns what you spend and earn into reports on its own. No bank account, no sign-up, no ads. The household budget is free, and the Android app is now on Google Play.'
+title: 'A Budget App With No Bank Account and No Sign-Up: I Built Ganeum, Now on iPhone and Android'
+description: 'Ganeum turns what you spend and earn into reports on its own. No bank account, no sign-up, no ads. The household budget is free, and it is now on the App Store and Google Play.'
 pubDate: 'Nov 16 2026'
-updatedDate: 'Dec 10 2026'
+updatedDate: 'Dec 16 2026'
 lang: 'en'
 heroImage: '../../../assets/ganeum/launch-cover-en.jpg'
-tags: ['ganeum', 'budget-app', 'small-business', 'bookkeeping', 'android', 'schedule-c']
+tags: ['ganeum', 'budget-app', 'small-business', 'bookkeeping', 'android', 'iphone', 'schedule-c']
 draft: false
 ---
 
-**Short version:** **Ganeum**, the budget and shop-ledger app I built myself, is now **on Google Play** (released December 10). The household budget is **free**. The Shop Ledger is **free for 15 days**, then $7.99 a month. There's no sign-up, no bank account to link and no ads. The iPhone app is still in Apple's review.
+**Short version:** **Ganeum**, the budget and shop-ledger app I built myself, is now **on the App Store and Google Play**. The Android app came out on December 10 and the iPhone app on December 16. The household budget is **free**. The Shop Ledger is **free for 15 days**, then $7.99 a month. There's no sign-up, no bank account to link and no ads.
+
+→ [Get Ganeum on the App Store](https://apps.apple.com/us/app/ganeum-budget-bookkeeping/id6833318058?pt=129781237&ct=itblog-ganeum-launch-en&mt=8)
 
 → [Get Ganeum on Google Play](https://play.google.com/store/apps/details?id=com.thoysinc.ganeum&referrer=utm_source%3Ditblog%26utm_medium%3Dblog%26utm_campaign%3Dganeum-launch-en)
 
@@ -53,7 +55,7 @@ Even if you photograph your receipts, it's nice to keep the paper originals in o
 
 You don't link a bank account or a card. You type in what you spend and earn. There's no sign-up and there are no ads, and what you enter is never sent to our servers. That also means you should make a backup file before you switch phones.
 
-The Android app works in English, Korean, Spanish and Vietnamese. (The web version doesn't have Spanish yet.)
+The app works in English, Korean, Spanish and Vietnamese. (The web version doesn't have Spanish yet.)
 
 ## Pricing
 
@@ -63,12 +65,13 @@ The Android app works in English, Korean, Spanish and Vietnamese. (The web versi
 | Personal Plus | $4.99, one time | Importing card or bank spreadsheets |
 | Shop Ledger | Free for 15 days, then $7.99/month or $69.99/year | Running a shop or a small business |
 
-These are US prices. On Android, you pay and cancel through Google Play.
+These are US prices. You pay and cancel through the App Store or Google Play, wherever you got the app.
 
 ## Where to get it
 
 - **Android:** [Google Play](https://play.google.com/store/apps/details?id=com.thoysinc.ganeum&referrer=utm_source%3Ditblog%26utm_medium%3Dblog%26utm_campaign%3Dganeum-launch-en), in the US, South Korea and Vietnam
-- **iPhone:** waiting for Apple's review. I'll update this post when it's out. Until then you can use it [on the web](https://app.thoysinc.com/en/)
+- **iPhone and iPad:** [App Store](https://apps.apple.com/us/app/ganeum-budget-bookkeeping/id6833318058?pt=129781237&ct=itblog-ganeum-launch-en&mt=8), iOS 15 or later, in the US, South Korea and Vietnam
+- **Computer:** nothing to install, just use it [on the web](https://app.thoysinc.com/en/)
 
 ## If you were a tester
 
@@ -78,4 +81,4 @@ This post started out as a call for testers. I had said sign-ups would stay open
 
 If something bugs you, please write to the same address. That helps more than anything.
 
-*There's a Korean version of this post on my life blog: [미국 가계부 앱, 직접 만들었어요 — 가늠이 Google Play에 나왔어요](https://life.thoysinc.com/ganeum-app-testers/).*
+*There's a Korean version of this post on my life blog: [미국 가계부 앱, 직접 만들었어요 — 가늠이 App Store와 Google Play에 나왔어요](https://life.thoysinc.com/ganeum-app-testers/).*
