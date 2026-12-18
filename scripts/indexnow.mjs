@@ -49,6 +49,6 @@ if (live.length === 0) process.exit(0);
 
 // 한 주소씩 GET 으로 보냅니다. 여러 주소를 한 번에 POST 하면 403 으로 거절되는 일이 있었습니다.
 for (const u of live) {
-	const r = await fetch('https://api.indexnow.org/indexnow?url=' + encodeURIComponent(u) + '&key=' + KEY);
+	const r = await fetch('https://www.bing.com/indexnow?url=' + encodeURIComponent(u) + '&key=' + KEY);
 	console.log(`${r.status} ${u}`);
 }
