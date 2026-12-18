@@ -5,7 +5,7 @@
 
 export const SITE_TITLE = 'thoysinc';
 export const SITE_DESCRIPTION =
-	'Windows Server, Active Directory, Entra ID, Intune, PowerShell — 실무에서 직접 부딪힌 것만 기록합니다.';
+	'Windows Server, Active Directory, Entra ID, Intune, PowerShell — 2002년부터 리테일 IT 현장에서 일한 Sr. IT Support Engineer가 홈랩 AD 구축, 보안 핫이슈, 매장 POS 운영처럼 실무에서 직접 부딪힌 것만 기록합니다.';
 
 export const AUTHOR = 'Jongmin (Amos) Jung';
 export const AUTHOR_BIO_KO =
