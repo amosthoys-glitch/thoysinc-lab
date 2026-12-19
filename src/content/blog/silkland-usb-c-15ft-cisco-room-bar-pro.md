@@ -1,6 +1,6 @@
 ---
 title: 'Cisco Room Bar Pro USB-C 케이블 — 바로 인식된 15ft 제품과, 노트북이 안 잡힐 때 확인할 것'
-description: 'Cisco Room Bar Pro에 USB-C로 노트북이 안 잡히나요? 처음 산 긴 케이블은 비디오와 오디오가 안 됐고, Silkland 15ft 케이블은 꽂자마자 인식됐어요. 연결 순서, Cisco가 말하는 케이블 조건, 먼저 확인할 것을 정리했어요.'
+description: 'Cisco Room Bar Pro에 USB-C로 노트북이 안 잡히나요? 처음 산 긴 케이블은 비디오와 오디오가 안 됐고, Silkland 15ft 케이블은 꽂자마자 인식됐어요. 연결 순서, Cisco가 말하는 케이블 조건, 회의실에서 먼저 확인할 것을 순서대로 정리했어요.'
 pubDate: 'Nov 20 2026'
 updatedDate: 'Dec 9 2026'
 lang: 'ko'

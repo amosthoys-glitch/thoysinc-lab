@@ -1,6 +1,6 @@
 ---
 title: 'Windows 11 23H2 Enterprise·Education 지원 종료 — 11월 11일에 끝났어요, 버전부터 확인하세요'
-description: 'Windows 11 23H2 Enterprise와 Education 판의 지원이 2026년 11월 11일에 끝났어요. 지금 어떤 버전이 언제까지 지원되는지 표로 정리하고, 우리 PC가 몇 버전인지 확인하는 방법을 적었어요.'
+description: 'Windows 11 23H2 Enterprise와 Education 판의 지원이 2026년 11월 11일에 끝났어요. 지금 어떤 버전이 언제까지 지원되는지 표로 정리하고, 우리 PC가 몇 버전인지 확인하는 방법과 24H2·25H2로 올릴 때 볼 점, 각 버전 지원 종료일을 적었어요.'
 pubDate: 'Nov 15 2026'
 lang: 'ko'
 translation: 'en/windows-11-23h2-enterprise-education-end-of-support'

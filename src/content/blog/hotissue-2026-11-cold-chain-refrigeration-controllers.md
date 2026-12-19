@@ -1,6 +1,6 @@
 ---
 title: '[보안 권고] 마트 냉장 장비 컨트롤러, 인터넷에 열려 있나요 — CISA·FBI 공동 권고'
-description: 'CISA와 FBI 등 다섯 기관이 마트·냉장 창고·냉장 운송의 온도 컨트롤러를 노린 공격을 경고했어요. 원격으로 설정을 바꿔 계속 가열·제상을 돌리게 만들 수 있다고 해요. 매장 IT가 지금 확인할 8가지를 정리했어요.'
+description: 'CISA와 FBI 등 다섯 기관이 마트·냉장 창고·냉장 운송의 온도 컨트롤러를 노린 공격을 경고했어요. 원격으로 설정을 바꿔 계속 가열·제상을 돌리게 만들 수 있다고 해요. 인터넷에 바로 노출된 컨트롤러가 없는지부터 보세요. 매장 IT가 지금 확인할 8가지를 정리했어요.'
 pubDate: 'Nov 16 2026'
 lang: 'ko'
 translation: 'en/hotissue-2026-11-cold-chain-refrigeration-controllers'

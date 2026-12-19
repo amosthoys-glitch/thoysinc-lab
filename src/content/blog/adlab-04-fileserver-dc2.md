@@ -1,6 +1,6 @@
 ---
 title: 'AD 홈랩 ④ 파일서버와, ISO 없이 만든 두 번째 DC'
-description: '이름만 파일서버였던 FS1에 AGDLP로 공유를 세우고, 설치 미디어 없이 기존 서버를 복제·sysprep 해서 두 번째 도메인 컨트롤러를 만든 기록. 설정이 엉뚱한 층에 있던 문제들까지.'
+description: '이름만 파일서버였던 FS1에 AGDLP로 공유를 세우고, 설치 미디어 없이 기존 서버를 복제·sysprep 해서 두 번째 도메인 컨트롤러를 만든 기록. 컨테이너와 OU를 헷갈린 컴퓨터 계정 정리, 설정이 엉뚱한 층에 있던 문제들과, 각각을 어디서 찾아 고쳤는지까지 정리했습니다.'
 pubDate: 'Nov 04 2026'
 lang: 'ko'
 translation: 'en/adlab-04-fileserver-dc2'
