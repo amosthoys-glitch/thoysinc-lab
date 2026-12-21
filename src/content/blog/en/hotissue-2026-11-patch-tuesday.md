@@ -2,6 +2,7 @@
 title: 'November 2026 Patch Tuesday: Outlook Zero-Day First, Then DCs'
 description: 'November 2026 Patch Tuesday: one exploited flaw, Outlook NTLM leak CVE-2026-124194 (CISA KEV). Patch Office first, then domain controllers and Exchange SE.'
 pubDate: 'Nov 11 2026'
+draft: true
 lang: 'en'
 translation: 'hotissue-2026-11-patch-tuesday'
 tags: ['security', 'hot-issue', 'patch-tuesday', 'outlook', 'active-directory', 'exchange', 'patching']

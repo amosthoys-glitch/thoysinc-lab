@@ -2,6 +2,7 @@
 title: '[이번 주 KEV] Barracuda 메일 보안 장비, Cisco BroadWorks, FreeSWITCH — 기한이 가까운 것부터'
 description: 'CISA가 11월 9~10일 KEV에 올린 것 중 아직 이 블로그에서 다루지 않은 것들입니다. Barracuda ESG는 인증 우회와 명령 주입을 묶어 root까지 가고, 연방 기한이 11월 13일입니다. Cisco BroadWorks XXE, FreeSWITCH·GPUStack 우회책까지 정리했습니다.'
 pubDate: 'Nov 12 2026'
+draft: true
 lang: 'ko'
 translation: 'en/hotissue-2026-11-barracuda-broadworks-freeswitch'
 tags: ['security', 'hot-issue', 'kev', 'barracuda', 'cisco', 'freeswitch', 'patching']

@@ -2,6 +2,7 @@
 title: '[Security This Week] Finish Before November 10 — GitLab RCE, Brotli and .NET Emergency Patches, .NET 8 and 9 End of Support'
 description: 'A CI/CD flaw that lets an unauthenticated attacker take over a GitLab server, and a Brotli decompression flaw that affects countless programs including .NET, are both being exploited. .NET 8 and 9 support ends the same day. Check commands and fixed versions inside.'
 pubDate: 'Nov 07 2026'
+draft: true
 lang: 'en'
 translation: 'hotissue-2026-11-gitlab-brotli-dotnet'
 tags: ['security', 'hot-issue', 'gitlab', 'dotnet', 'brotli', 'patching']

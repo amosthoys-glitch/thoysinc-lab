@@ -2,6 +2,7 @@
 title: '[Security This Week] Alpine SSH Password Bypass, a Chrome Zero-Day, Zyxel Switches — What to Lock Down First'
 description: 'An OpenSSH flaw that lets one long password log in to Alpine Linux SSH was exploited within hours of disclosure. Chrome fixed its eighth zero-day of the year, and attacks on Zyxel switches bypassed an earlier patch. Check commands and fixed versions inside.'
 pubDate: 'Nov 10 2026'
+draft: true
 lang: 'en'
 translation: 'hotissue-2026-11-openssh-chrome-zyxel'
 tags: ['security', 'hot-issue', 'openssh', 'linux', 'chrome', 'zyxel', 'patching']

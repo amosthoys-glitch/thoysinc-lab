@@ -5,7 +5,7 @@ pubDate: 'Nov 17 2026'
 lang: 'en'
 translation: 'hotissue-2026-11-puppet-server-report-rce'
 tags: ['security', 'hot-issue', 'puppet', 'configuration-management', 'patching']
-draft: false
+draft: true
 ---
 
 > Scope: CISA KEV listing of November 17, 2026 and the Perforce advisory · Sources are at the end

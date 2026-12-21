@@ -1,7 +1,8 @@
 ---
-title: '[Advisory] Are Your Grocery Refrigeration Controllers Open to the Internet? — CISA and FBI Joint Guidance'
-description: 'CISA, the FBI and three other agencies warned about attacks on temperature controllers in grocery stores, cold storage and refrigerated transport. Attackers can change settings remotely and force units into nonstop heating and defrost. Eight things store IT should check now.'
+title: 'How to Check Whether Your Grocery Refrigeration Controllers Are Open to the Internet — 8 Checks for Store IT'
+description: 'If a grocery or cold-storage temperature controller is reachable from the internet, someone outside can change its settings and force nonstop heating and defrost. Based on the November 2026 CISA and FBI joint guidance: eight checks for store IT, questions for your refrigeration vendor, and a free outside scan.'
 pubDate: 'Nov 16 2026'
+updatedDate: 'Dec 21 2026'
 lang: 'en'
 translation: 'hotissue-2026-11-cold-chain-refrigeration-controllers'
 tags: ['security', 'hot-issue', 'ot', 'retail', 'grocery', 'refrigeration']
@@ -15,7 +16,7 @@ tags: ['security', 'hot-issue', 'ot', 'retail', 'grocery', 'refrigeration']
 
 **Short version:** If a refrigeration or freezer controller is **reachable straight from the internet**, close it off now. Put these devices on an **OT-only VLAN separate from the store's business network**, **change default passwords**, and **update the firmware**. The warning is that attackers can change settings remotely and force units into **nonstop heating and defrost cycles**.
 
-## What happened
+## Why this is worth checking
 
 On **November 5**, CISA, the FBI, the Department of Health and Human Services (HHS), the Department of Agriculture (USDA) and the Department of Transportation (DoT) released joint guidance about malicious activity targeting **electronic temperature controllers and commercial refrigeration controllers in retail grocery and cold storage facilities**. These devices handle remote temperature monitoring, temperature logging, defrost cycle management and energy optimization, and they also ride along in refrigerated trucks.
 
@@ -28,7 +29,7 @@ The possible results:
 - Shorter equipment life and **fire hazards**
 - **Losing sight of the actual temperature** — what the guidance calls a "denial-of-view condition"
 
-## Eight things store IT should check now (in the guidance's order)
+## Eight things for store IT to check (in the guidance's order)
 
 1. **Remove internet exposure** — don't leave controller panels directly on the internet. If you need remote access, put it behind an up-to-date firewall or edge device
 2. **Isolate OT devices** — keep operational technology like refrigeration on **its own VLAN, separate from the business network**

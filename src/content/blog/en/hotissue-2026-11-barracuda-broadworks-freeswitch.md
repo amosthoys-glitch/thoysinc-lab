@@ -2,6 +2,7 @@
 title: '[This Week in KEV] Barracuda Email Gateways, Cisco BroadWorks, FreeSWITCH — Nearest Deadline First'
 description: 'The KEV additions from November 9–10 that this blog has not covered yet. Barracuda ESG chains an auth bypass with command injection to reach root, with a federal deadline of November 13. Plus Cisco BroadWorks XXE and the FreeSWITCH and GPUStack workarounds.'
 pubDate: 'Nov 12 2026'
+draft: true
 lang: 'en'
 translation: 'hotissue-2026-11-barracuda-broadworks-freeswitch'
 tags: ['security', 'hot-issue', 'kev', 'barracuda', 'cisco', 'freeswitch', 'patching']

@@ -5,7 +5,7 @@ pubDate: 'Nov 29 2026'
 lang: 'ko'
 translation: 'en/hotissue-2026-11-1password-github-breach'
 tags: ['security', 'hot-issue', '1password', 'github', 'phishing']
-draft: false
+draft: true
 ---
 
 > 기준: 2026년 11월 25일 1Password 공지(11월 29일 다시 확인), GitHub 공식 문서 · 출처는 글 끝에 있어요

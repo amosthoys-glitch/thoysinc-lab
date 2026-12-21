@@ -5,7 +5,7 @@ pubDate: 'Nov 17 2026'
 lang: 'ko'
 translation: 'en/hotissue-2026-11-puppet-server-report-rce'
 tags: ['security', 'hot-issue', 'puppet', 'configuration-management', 'patching']
-draft: false
+draft: true
 ---
 
 > 기준: 2026년 11월 17일 CISA KEV 등재, Perforce 공지 · 출처는 글 끝에 있어요

@@ -2,6 +2,7 @@
 title: '[Security This Week] Check Your VPN Appliances First — Ivanti Connect Secure Auth-Bypass Chain, Cisco ASA/FTD Remote Reload'
 description: 'Two VPN appliance flaws CISA added to its Known Exploited Vulnerabilities list in the last week of October. What the problem is, how to tell whether you are affected, and what to do on the Active Directory side after patching.'
 pubDate: 'Nov 07 2026'
+draft: true
 lang: 'en'
 translation: 'hotissue-2026-11-vpn-ivanti-cisco'
 tags: ['security', 'hot-issue', 'vpn', 'ivanti', 'cisco', 'active-directory']

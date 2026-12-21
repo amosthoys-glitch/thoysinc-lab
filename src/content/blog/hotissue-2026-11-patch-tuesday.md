@@ -2,6 +2,7 @@
 title: '[11월 Patch Tuesday] Outlook 제로데이와 도메인 컨트롤러 — 이번 달 먼저 올릴 것'
 description: '11월 정기 보안 업데이트에서 실제 공격에 쓰인 것은 Outlook NTLM 유출 취약점 하나입니다. 다만 Active Directory와 LDAP, Exchange에 무게 있는 취약점이 함께 나와 도메인 컨트롤러부터 올려야 합니다. 대상, KB 번호, 순서를 정리했습니다.'
 pubDate: 'Nov 11 2026'
+draft: true
 lang: 'ko'
 translation: 'en/hotissue-2026-11-patch-tuesday'
 tags: ['security', 'hot-issue', 'patch-tuesday', 'outlook', 'active-directory', 'exchange', 'patching']

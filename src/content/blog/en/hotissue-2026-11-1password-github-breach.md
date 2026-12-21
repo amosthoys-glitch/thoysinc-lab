@@ -5,7 +5,7 @@ pubDate: 'Nov 29 2026'
 lang: 'en'
 translation: 'hotissue-2026-11-1password-github-breach'
 tags: ['security', 'hot-issue', '1password', 'github', 'phishing']
-draft: false
+draft: true
 ---
 
 > Scope: 1Password's notice of November 25, 2026 (rechecked November 29) and GitHub's official docs · Sources are at the end
