@@ -60,4 +60,4 @@ GitHub 조직 **Settings → Personal access tokens**에서 세 가지를 볼 �
 
 - [1Password, Update on a security incident involving 1Password's backend systems](https://1password.com/blog/update-on-nov-2026-security-incident) — 2026-11-25 공지, 2026-11-29 다시 확인(RCA 아직 없음)
 - [GitHub Docs, Setting a personal access token policy for your organization](https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/setting-a-personal-access-token-policy-for-your-organization) — classic·fine-grained 토큰 기본값, 최대 수명 366일, 승인 정책
-- 함께 보면 좋은 글: 집에서 받는 사칭 문자는 미국살이 노트의 [사기 문자 구별법 글](https://life.thoysinc.com/scam-text-messages-usa/)에 정리했어요
+- 함께 보면 좋은 글: 집에서 받는 사칭 문자는 토이스네의 [사기 문자 구별법 글](https://life.thoysinc.com/scam-text-messages-usa/)에 정리했어요
