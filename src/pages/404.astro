@@ -23,7 +23,42 @@ import { url } from '../lib/urls';
 			<h1>찾는 글이 없습니다</h1>
 			<p>주소가 바뀌었거나 내린 글이에요. <a href={url('blog/')}>글 목록</a>에서 찾아보세요.</p>
 			<p lang="en">This page has moved or was taken down. Browse <a href={url('blog/')}>all posts</a>.</p>
+		<div id="near" hidden>
+			<p id="near-label"></p>
+			<ul id="near-list"></ul>
+		</div>
 		</main>
+	{/* 줄여 보인 주소("/some-post...")나 뒤에 글자가 붙은 주소를 맞는 글로 이어 줍니다. */}
+	<script is:inline>
+		(async function () {
+			let path = location.pathname;
+			try { path = decodeURIComponent(path); } catch (e) {}
+			const cut = ((path.toLowerCase().match(/^\/[a-z0-9/-]*/) || [''])[0]).replace(/[/-]+$/, '');
+			const en = /^\/blog\/en(\/|$)/.test(cut);
+			if (cut.replace(/^\/blog(\/en)?(\/|$)/, '/').length < 5) return;
+			let pages = [];
+			try {
+				const xml = await (await fetch('/sitemap-0.xml')).text();
+				pages = [...xml.matchAll(/<loc>https?:\/\/[^/<]+([^<]*)<\/loc>/g)].map((m) => m[1]);
+			} catch (e) { return; }
+			const go = (p) => location.replace(p + location.search + location.hash);
+			const exact = pages.find((p) => p.replace(/\/$/, '') === cut);
+			if (exact && exact !== path) return go(exact);
+			const near = pages.filter((p) => p.startsWith(cut) && /^\/blog\/en\//.test(p) === en);
+			if (near.length === 1) return go(near[0]);
+			if (near.length < 2 || near.length > 6) return;
+			document.getElementById('near-label').textContent = en ? 'Were you looking for one of these?' : '혹시 이 글을 찾으셨나요?';
+			for (const p of near) {
+				const a = document.createElement('a');
+				a.href = p;
+				a.textContent = p.replace(/^\/(blog\/)?(en\/)?|\/$/g, '').replace(/-/g, ' ');
+				const li = document.createElement('li');
+				li.append(a);
+				document.getElementById('near-list').append(li);
+			}
+			document.getElementById('near').hidden = false;
+		})();
+	</script>
 		<Footer />
 	</body>
 </html>
