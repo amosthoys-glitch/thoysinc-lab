@@ -5,7 +5,6 @@ import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
 import PostMeta from '../../components/PostMeta.astro';
-import { SITE_DESCRIPTION } from '../../consts';
 import { getPosts } from '../../lib/posts';
 import { url } from '../../lib/urls';
 
@@ -15,7 +14,7 @@ const posts = await getPosts();
 <!doctype html>
 <html lang="ko">
 	<head>
-		<BaseHead title="IT 블로그 글 모음: Microsoft 365·Windows·보안·홈랩" description={SITE_DESCRIPTION} />
+		<BaseHead title="IT 블로그 글 모음: Microsoft 365·Windows·보안·홈랩" description="Microsoft 365, Windows 11, Entra ID, Intune, 보안 핫이슈, 홈랩 Active Directory 글을 한곳에 모았어요. 매장과 사무실에서 실제로 부딪힌 문제를 어떤 순서로 풀었는지, 무엇을 먼저 확인하면 되는지 날짜순으로 볼 수 있고, 새 글이 맨 위에 와요." />
 		<style>
 			main {
 				width: 800px;
