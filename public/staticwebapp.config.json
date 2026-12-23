@@ -1,0 +1,99 @@
+{
+  "routes": [
+    {
+      "route": "/blog/hotissue-2026-11-1password-github-breach",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hotissue-2026-11-1password-github-breach",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/hotissue-2026-11-barracuda-broadworks-freeswitch",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hotissue-2026-11-barracuda-broadworks-freeswitch",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/hotissue-2026-11-gitlab-brotli-dotnet",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hotissue-2026-11-gitlab-brotli-dotnet",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/hotissue-2026-11-m365-exchange-outage",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hotissue-2026-11-m365-exchange-outage",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/hotissue-2026-11-openssh-chrome-zyxel",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hotissue-2026-11-openssh-chrome-zyxel",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/hotissue-2026-11-patch-tuesday",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hotissue-2026-11-patch-tuesday",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/hotissue-2026-11-puppet-server-report-rce",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hotissue-2026-11-puppet-server-report-rce",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/hotissue-2026-11-vpn-ivanti-cisco",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hotissue-2026-11-vpn-ivanti-cisco",
+      "redirect": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/hello",
+      "redirect": "/about/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/en/hello",
+      "redirect": "/about/",
+      "statusCode": 301
+    }
+  ],
+  "responseOverrides": {
+    "404": {
+      "rewrite": "/404.html"
+    }
+  }
+}

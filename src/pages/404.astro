@@ -1,0 +1,29 @@
+---
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jongmin (Amos) Jung
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { url } from '../lib/urls';
+---
+<!doctype html>
+<html lang="ko">
+	<head>
+		<BaseHead ads={false} noindex title="찾는 글이 없습니다 · Page not found" description="주소가 바뀌었거나 내린 글이에요. 글 목록에서 찾아보세요." />
+		<style>
+			main {
+				width: 720px;
+				max-width: calc(100% - 2em);
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>찾는 글이 없습니다</h1>
+			<p>주소가 바뀌었거나 내린 글이에요. <a href={url('blog/')}>글 목록</a>에서 찾아보세요.</p>
+			<p lang="en">This page has moved or was taken down. Browse <a href={url('blog/')}>all posts</a>.</p>
+		</main>
+		<Footer />
+	</body>
+</html>
