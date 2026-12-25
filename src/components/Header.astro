@@ -20,7 +20,7 @@ const en = lang === 'en';
 	<nav class="th-menu" aria-label={en ? 'Menu' : '메뉴'}>
 		<a href={url('blog')}>{en ? 'Blog' : '글 목록'}</a>
 		<a href={url('tags')}>{en ? 'Tags' : '태그'}</a>
-		<a href={url('about')}>{en ? 'About' : '소개'}</a>
+		<a href={url(en ? 'en/about/' : 'about/')}>{en ? 'About' : '소개'}</a>
 		<a href={SOCIAL.github}>GitHub</a>
 	</nav>
 	<div class="th-end"><a class="th-thoys" href={en ? 'https://www.thoysinc.com/en/' : 'https://www.thoysinc.com/'} aria-label={en ? 'Thoys home' : 'Thoys 홈으로'}><img src={url('assets/brand/thoys-symbol-fill.svg')} alt="" width="16" height="16" />Thoys</a></div>

@@ -1,186 +1,26 @@
 ---
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Jongmin (Amos) Jung
+import AboutView from '../components/AboutView.astro';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { AUTHOR, SOCIAL } from '../consts';
 ---
 
 <!doctype html>
 <html lang="ko">
 	<head>
 		<BaseHead
-			title="About: IT 지원 엔지니어 Amos Jung — Microsoft 365·보안·Help Desk 이야기"
-			description={`${AUTHOR} — Sr. IT Support Engineer. 2002년 브루클린의 슈퍼마켓 체인에서 IT 일을 시작해 지금은 애리조나에서 IT 지원을 맡고 있습니다. 해온 일, 다루는 기술(Help Desk·Microsoft 365·Power BI·POS), 이 블로그를 쓰는 이유.`}
+			title="소개 — IT 관리자 실무 노트는 어떤 블로그인가요"
+			description="현장에서 겪은 IT 문제, 홈랩에서 직접 세워 본 Active Directory와 그룹 정책, 이번 주 보안 이슈를 적는 블로그입니다. 2002년부터 매장 IT를 맡아 온 Sr. IT Support Engineer가 시험해 본 스크립트와 설정만 올리고, 틀린 곳은 고친 날짜와 함께 바로잡습니다. 쓰는 글 세 가지와 글 쓰는 방식을 소개합니다."
 		/>
-		<style>
-			main {
-				width: 720px;
-				max-width: calc(100% - 2em);
-			}
-			dl {
-				display: grid;
-				grid-template-columns: max-content 1fr;
-				gap: 0.5em 1.5em;
-				margin: 1.5em 0;
-			}
-			dt {
-				color: rgb(var(--gray));
-			}
-			dd {
-				margin: 0;
-			}
-			.roles {
-				margin: 1.5em 0;
-				padding: 0;
-				list-style: none;
-			}
-			.roles li {
-				padding: 1em 0;
-				border-bottom: 1px solid rgb(var(--gray-light));
-			}
-			.roles .when {
-				color: rgb(var(--gray));
-				font-size: 0.9em;
-			}
-			.roles .what {
-				margin: 0.4em 0 0 0;
-				color: rgb(var(--gray-dark));
-			}
-			.roles strong {
-				font-size: 1.05em;
-			}
-			.headline {
-				margin: -0.4em 0 1.2em 0;
-				color: rgb(var(--gray));
-				font-size: 0.95em;
-			}
-		</style>
+		<link rel="alternate" hreflang="ko" href="https://blog.thoysinc.com/about/" />
+		<link rel="alternate" hreflang="en" href="https://blog.thoysinc.com/en/about/" />
+		<link rel="alternate" hreflang="x-default" href="https://blog.thoysinc.com/about/" />
 	</head>
 	<body>
 		<Header />
-		<main>
-			<h1>About</h1>
-			<p class="headline">
-				Sr. IT Support Engineer · Help Desk &amp; ITSM · Microsoft 365 · Power BI · Retail &amp; POS
-				Systems · SAP Business One 학습 중 · 한국어/영어
-			</p>
-			<p>
-				{AUTHOR} 입니다. 2002년 브루클린의 슈퍼마켓 체인에서 IT 일을 시작했고, 지금은 애리조나
-				챈들러의 ATEC USA, Inc. 에서 IT 지원을 맡고 있습니다. 전공은 성서학이었고, IT 는 전부
-				현장에서 배웠습니다.
-			</p>
-
-			<h2>해온 일</h2>
-			<ul class="roles">
-				<li>
-					<strong>ATEC USA, Inc.</strong> — Sr. IT Support Engineer
-					<div class="when">2026.05 – 현재 · 애리조나 챈들러</div>
-					<p class="what">
-						회사의 IT 헬프데스크 플랫폼을 Microsoft 365 위에 직접 설계하고 만들었습니다. SharePoint
-						목록으로 티켓 시스템을 만들고 QR 코드·링크·Teams 로 접수받아 분류, 우선순위, SLA, 처리
-						시간을 추적합니다. 티켓과 연결된 전사 IT 자산 대장, Power Automate 로 만든 알림·주간
-						요약·자산 라벨 갱신, 입사·퇴사 때 장비 지급과 회수를 티켓으로 잇는 절차, Excel Office
-						Scripts 와 Power BI 로 만든 주간·월간 보고서까지 맡았고, 유지보수와 인수인계를 위한
-						구성 문서도 남겼습니다. 하드웨어·소프트웨어·네트워크 일상 지원도 함께 합니다.
-					</p>
-				</li>
-				<li>
-					<strong>Dessert Lover Inc.</strong> — 시스템 관리자
-					<div class="when">2024.08 – 2025.09 · 애리조나 피닉스</div>
-					<p class="what">
-						여러 매장의 POS 시스템을 관리하고, 매장과 사무실의 데스크탑과 무선 네트워크를
-						운영했습니다. 직원 대상 하드웨어·소프트웨어·네트워크 지원과 함께 매장 운영(인력, 인사,
-						재고 관리)도 맡았습니다.
-					</p>
-				</li>
-				<li>
-					<strong>한미문화교육센터 (Korean American Culture and Education Center)</strong> — 데스크탑 지원 기술자
-					<div class="when">2021.08 – 2026.05 · 애리조나 챈들러</div>
-					<p class="what">
-						센터의 노트북과 데스크탑을 현장에서 지원하고 하드웨어·소프트웨어 문제를 진단해
-						해결했습니다. 지역 주민의 디지털 활용 능력을 높이는 컴퓨터 강좌도 운영했습니다.
-					</p>
-				</li>
-				<li>
-					<strong>Super Associated Supermarket</strong> — 시스템 관리자
-					<div class="when">2009.06 – 2010.04 · 뉴욕 퀸즈</div>
-					<p class="what">
-						본사 사용자를 위한 Active Directory 를 구축하고 부서별 OU 로 조직을 나눴으며, Exchange 를 AD 와
-						연동해 사내 메일을 운영했습니다. 서버 2대, 사용자 10명 규모에서 운영망과 스테이징망을 VLAN
-						으로 나누는 작업을 계획하고 실행했습니다. 사용자 하드웨어·소프트웨어 문제 해결, 회계 부서의 QuickBooks(외상 매입금)
-						지원, BRData 백오피스로 소매 가격 관리도 맡았습니다.
-					</p>
-				</li>
-				<li>
-					<strong>Bogopa Service Corp / Food Bazaar Supermarket</strong> — 시스템 관리자 / 가격 관리 팀장
-					<div class="when">2002.08 – 2009.03 · 뉴욕 브루클린</div>
-					<p class="what">
-						신규 매장 15곳 오픈의 IT 프로젝트를 일정과 예산 안에 마쳤습니다. 보안이 갖춰진 LAN/WAN
-						을 설치·구성·유지하고 Windows 서버와 데스크탑을 관리했으며, 여러 지점의 사용자 200명
-						이상을 Tier 2·3 로 지원했습니다. 가격 관리 팀을 이끌며 자체 그룹웨어와 연동된 BRData 로
-						일일·프로모션 가격을 운영했습니다.
-					</p>
-				</li>
-			</ul>
-
-			<h2>이 블로그를 쓰는 이유</h2>
-			<p>
-				첫째, 제가 다시 찾아볼 문서가 필요해서입니다. 3년 전에 해결한 문제를 3년 뒤에 다시 만나는
-				일이 반복됩니다. 둘째, 한국어로 된 Windows 인프라 실무 자료가 너무 적습니다. AD 스키마
-				확장이나 Entra Connect 동기화 오류 같은 걸 한국어로 검색하면 나오는 게 거의 없습니다.
-			</p>
-
-			<h2>쓰지 않는 것</h2>
-			<ul>
-				<li>공식 문서 번역·요약</li>
-				<li>검증 안 한 스크립트</li>
-				<li>"10가지 팁" 류의 목록 글</li>
-			</ul>
-
-			<h2>글 형식</h2>
-			<ul>
-				<li>환경(OS 빌드, 제품 버전)을 글머리에 밝힙니다</li>
-				<li>PowerShell 스크립트는 붙여넣고 바로 돌아가는 상태로 올립니다</li>
-				<li>틀린 내용을 알려 주시면 본문을 고치고 <code>updatedDate</code> 를 남깁니다</li>
-			</ul>
-
-			<h2>홈랩</h2>
-			<p>
-				2009년에 본사용 Active Directory 를 세워 본 적이 있습니다. 다만 그 뒤로는 매장 현장 쪽
-				일이 대부분이었고, 그때 손대지 않은 영역이 많이 남아 있습니다. 그래서
-				<code>thoyslab.local</code> 로 처음부터 다시 세워 보고 있습니다. 도메인 컨트롤러, 그룹 정책,
-				인증서 서비스, 하이브리드 조인까지 실제로 세워 보고 부순 뒤 그 기록을 남깁니다.
-				프로덕션에서 못 해 보는 실험을 여기서 합니다.
-			</p>
-			<p>
-				그래서 이 블로그의 글은 세 종류입니다. <b>현장에서 실제로 겪은 것</b>, <b>홈랩에서 직접
-				세워 보며 배운 것</b>, 그리고 <b>이번 주 관리자가 챙겨야 할 보안 이슈</b>. 어느 쪽인지는 글머리에 밝힙니다.
-			</p>
-
-			<h2>학력</h2>
-			<dl>
-				<dt>2011 – 2013</dt>
-				<dd>World Mission University, CA — 성서학 학사</dd>
-				<dt>1997 – 1999</dt>
-				<dd>Nyack College, NY</dd>
-			</dl>
-
-			<h2>연락</h2>
-			<dl>
-				<dt>Email</dt>
-				<dd><a href={SOCIAL.email}>info@thoysinc.com</a></dd>
-				<dt>GitHub</dt>
-				<dd><a href={SOCIAL.github} target="_blank" rel="noopener">amosthoys-glitch</a></dd>
-				<dt>LinkedIn</dt>
-				<dd><a href={SOCIAL.linkedin} target="_blank" rel="noopener">jongmin-jung</a></dd>
-			</dl>
-
-			<p>
-				글에 틀린 내용이 있으면 알려주세요. 확인하고 본문을 수정한 뒤 <code>updatedDate</code> 를 남깁니다.
-			</p>
-		</main>
+		<AboutView />
 		<Footer />
 	</body>
 </html>

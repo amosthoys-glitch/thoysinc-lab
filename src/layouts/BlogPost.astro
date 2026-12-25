@@ -139,7 +139,7 @@ const jsonLd = {
 						{/* 글쓴이 한 줄(2026-12-18 참모실·AdSense 점검: 작성자가 JSON-LD에만 있고 화면엔 없었어요) */}
 						<p class="byline">
 							{lang === 'en' ? 'By ' : '글 '}
-							<a href={url('about/')} rel="author">{AUTHOR}</a>
+							<a href={url(lang === 'en' ? 'en/about/' : 'about/')} rel="author">{AUTHOR}</a>
 							{lang === 'en' ? ' · Sr. IT Support Engineer, doing hands-on IT support since 2002' : ' · 2002년부터 현장에서 IT 지원을 해 온 Sr. IT Support Engineer'}
 						</p>
 						{
