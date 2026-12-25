@@ -169,3 +169,6 @@ hr {
 	/* added line to stop words getting smushed together (as they go onto separate lines and some screen readers do not understand line feeds as a space */
 	white-space: nowrap;
 }
+
+/* 바닥(종이 마을) 글꼴은 이 사이트 본문과 같게 */
+body footer.tv { --tv-font: var(--sans); }
