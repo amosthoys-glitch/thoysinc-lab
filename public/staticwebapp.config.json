@@ -1,6 +1,11 @@
 {
   "routes": [
     {
+      "route": "/about",
+      "redirect": "https://www.thoysinc.com/about/#it-blog",
+      "statusCode": 301
+    },
+    {
       "route": "/blog/hotissue-2026-11-1password-github-breach",
       "redirect": "/blog/",
       "statusCode": 301
