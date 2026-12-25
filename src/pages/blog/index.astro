@@ -29,15 +29,15 @@ const posts = await getPosts();
 				padding: 0.4em 1em;
 				border: 1px solid rgb(var(--gray-light));
 				border-radius: 999px;
-				background: white;
+				background: var(--card);
 				color: rgb(var(--gray-dark));
 				font: inherit;
 				font-size: 0.9em;
 				cursor: pointer;
 			}
 			.filters button[aria-pressed='true'] {
-				border-color: rgb(var(--accent));
-				background: rgb(var(--accent));
+				border-color: var(--accent);
+				background: var(--accent);
 				color: white;
 			}
 			ul {
@@ -62,7 +62,7 @@ const posts = await getPosts();
 				text-decoration: none;
 			}
 			li h2 a:hover {
-				color: rgb(var(--accent));
+				color: var(--accent);
 			}
 			li p.excerpt {
 				margin: 0.5em 0 0.75em 0;
